@@ -42,6 +42,9 @@ Run the following to create install the grpc python3 lib for your user account
 
 > pip3 install grpcio grpcio-tools --user
 
+# Testing via cardano-cli
+
+To ensure testing is covering expected usage we should use cardano-cli to talk to the nodes , this will allow ensure that we create resources accurately and dont introduce states the users wont be able to create. We might need some negative cases to cover stability which could require injection of unexpected GPRC data but those will be minimal.
 
 ## Generating bindings
 
