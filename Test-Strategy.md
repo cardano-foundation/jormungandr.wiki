@@ -1,4 +1,5 @@
-# intro
+# Introduction
+
 This page will detail the test strategy for jormungandr , it is not intended to be a fully comprehensive test plan but to define our next few iterations and how we will test them.
 
 # Platform
