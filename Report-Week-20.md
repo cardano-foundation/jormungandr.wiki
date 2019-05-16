@@ -1,4 +1,4 @@
-# Summary Week 20
+## Summary
 
 Steady progress towards our first network-less milestone, bringing refinement and the last major bits of work linked to the state tracking, and block creation/approval. The ledger is mostly complete, with a few small items to improve and refactor
 
