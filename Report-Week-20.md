@@ -38,7 +38,7 @@ interfaces.
 * Introducing node to wallet backend team leader: Installation and usage.
 * Guided tour on format block&messages formats and REST APIs.
 
-### Multi-signature 🔑 
+### Multi-signature 🔑:key:
 
 * Initial integration in ledger of a simple protocol/native level recursive scheme
 
