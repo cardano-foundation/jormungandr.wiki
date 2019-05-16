@@ -31,7 +31,7 @@ interfaces.
 ### Network
 
 * Protocol for downloading/rejecting block from a peer announcing a block header
-* Various misc improvements to
+* Various misc improvements to primitives and management of connections
 
 ### Wallet backend integration has started:
 
