@@ -46,3 +46,12 @@ interfaces.
 
 * Block format updates linked to other improvements and discrepancies
 * documentation about update system and multi-signature
+* Start of a user guide: [User Guide](https://input-output-hk.github.io/jormungandr/)
+
+### QA
+
+* QA and testing is still far behind, but is currently catching up, adding new test scenarios and automation in the picture 
+
+## Next
+
+* Reaching first milestone
